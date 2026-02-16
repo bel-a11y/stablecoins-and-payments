@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { getStablecoinData, formatUSD } from "@/lib/api";
 
 const topics = [
   {
@@ -24,7 +25,15 @@ const topics = [
   },
 ];
 
-export default function Home() {
+export default async function Home() {
+  let marketCap: string | null = null;
+  try {
+    const data = await getStablecoinData();
+    marketCap = formatUSD(data.totalMarketCap);
+  } catch {
+    // silently fail — just won't show the number
+  }
+
   return (
     <div className="space-y-12">
       {/* Hero */}
@@ -36,6 +45,11 @@ export default function Home() {
           A knowledge base for exploring crypto topics — research, live data, and insights.
           Built for both beginners and experienced crypto users.
         </p>
+        {marketCap && (
+          <p className="mt-6 text-sm text-gray-500">
+            Total stablecoin market cap: <span className="text-white font-semibold">{marketCap}</span>
+          </p>
+        )}
       </section>
 
       {/* Topics Grid */}
