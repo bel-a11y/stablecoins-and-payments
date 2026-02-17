@@ -1,36 +1,48 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Crypto Education & Resource Webpage
 
-## Getting Started
+An educational web platform designed to help newcomers understand crypto — and give experienced users a structured place to explore specific verticals in depth. Built as a personal learning project that evolved into a full resource hub.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## What It Does
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- **Educational landing page** — welcoming entry point for people new to crypto
+- **Topic library** — deep dives into specific crypto verticals with research, data, and insights
+- **Live market dashboard** — real-time data pulled from public APIs (e.g. stablecoin market cap)
+- **Blog** — articles and insights on topics across the crypto ecosystem
+- **Research library** — browse and read research files organized by topic
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Topics Covered
 
-## Learn More
+| Topic | Status |
+|-------|--------|
+| Stablecoins & Payments | Active |
+| DATs (Digital Asset Tokens / Real World Assets) | Coming Soon |
+| DeFi Vaults & Yield Strategies | Coming Soon |
 
-To learn more about Next.js, take a look at the following resources:
+More verticals will be added over time as the project grows.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Built With
 
-## Deploy on Vercel
+- [Next.js](https://nextjs.org/) — React framework for web apps
+- [TypeScript](https://www.typescriptlang.org/) — typed JavaScript
+- [Tailwind CSS](https://tailwindcss.com/) — styling
+- Public crypto APIs for live market data
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Background
+
+This project started as a personal resource for learning about stablecoins and payments rails. As my interest in crypto expanded, so did the scope — it's now being built into a broader educational platform covering multiple verticals including DeFi, tokenization, real-world assets, and more.
+
+The goal is simple: make crypto less intimidating for newcomers, while also providing structured, research-backed content for people who want to go deeper.
+
+---
+
+## Status
+
+Actively in development. New topics, blog posts, and data features are being added regularly.
