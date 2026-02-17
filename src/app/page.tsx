@@ -39,7 +39,7 @@ export default async function Home() {
       {/* Hero */}
       <section className="text-center py-16">
         <h1 className="text-4xl sm:text-5xl font-bold text-white mb-4">
-          Crypto Research Dashboard
+          Welcome...Are you ready to get edumacated?
         </h1>
         <p className="text-lg text-gray-400 max-w-2xl mx-auto">
           A knowledge base for exploring crypto topics — research, live data, and insights.

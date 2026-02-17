@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Crypto Research Dashboard",
+  title: "Crypto Edumacation",
   description: "A knowledge base and dashboard for crypto research — stablecoins, payments, DATs, DeFi vaults, and more.",
 };
 
@@ -39,7 +39,7 @@ export default function RootLayout({
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="flex items-center justify-between h-16">
               <Link href="/" className="text-xl font-bold text-white">
-                Crypto Research
+                Crypto Edumacation
               </Link>
               <div className="flex gap-1">
                 {navLinks.map((link) => (
